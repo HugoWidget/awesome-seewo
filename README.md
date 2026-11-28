@@ -304,6 +304,14 @@
   **特点**：默认 DRY-RUN，需显式 `-Execute` 才写入；硬编码安全检查；提供独立只读校验脚本。  
   **许可证**：MIT
 
+- [seewo-fv86eb-touch-linux](https://github.com/yangren114514/seewo-fv86eb-touch-linux)
+
+  ![Stars](https://img.shields.io/github/stars/yangren114514/seewo-fv86eb-touch-linux?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/yangren114514/seewo-fv86eb-touch-linux?style=flat-square)  
+  **技术栈**：C、Shell、Makefile  
+  **功能**：希沃 FV86EB 在 Linux 下的用户态触摸驱动。  
+  **特点**：无需内核补丁、initramfs 重建或内核模块；设备掉线自动重连、必要时重发 Feature Report。  
+  **许可证**：GPL-2.0
+
 ## 工具与辅助
 
 - [SeewoPan](https://github.com/PANDAJSR/SeewoPan)
@@ -461,6 +469,22 @@
   **特点**：项目由 AI 生成，使用前建议复核。  
   **许可证**：MIT
 
+- [seewo-fix](https://github.com/FaintGhost/seewo-fix)
+
+  ![Stars](https://img.shields.io/github/stars/FaintGhost/seewo-fix?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/FaintGhost/seewo-fix?style=flat-square)  
+  **技术栈**：Go、Python、Shell  
+  **功能**：把 PowerPoint / WPS 的 `.pptx` 在本机转成可在希沃白板中打开的 `.enbx`，文字、表格和受支持的动画仍可编辑。  
+  **特点**：面向 Apple Silicon Mac 的桌面应用并附带 CLI；课件在本机处理。  
+  **许可证**：未知
+
+- [seewo-enbx-to-pptx](https://github.com/fish-yps/seewo-enbx-to-pptx)
+
+  ![Stars](https://img.shields.io/github/stars/fish-yps/seewo-enbx-to-pptx?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/fish-yps/seewo-enbx-to-pptx?style=flat-square)  
+  **技术栈**：Node.js、JavaScript  
+  **功能**：从希沃白板分享链接下载课件原始文件（ENBX)，重新打包成可编辑的 PowerPoint `.pptx`，无需安装希沃白板客户端。  
+  **特点**：直接解析希沃 XML，文字为真实文本框而非截图；支持布局自检与逐页渲染。  
+  **许可证**：MIT
+
 ## 教程与指南
 
 - [seewo-tutorial-web](https://github.com/seewo-geek/seewo-tutorial-web)
@@ -483,7 +507,7 @@
 
 这些并非希沃工具合集，而是可用于一体机的辅助工具清单，一并收录：
 
-- [智教联盟辅助工具收集帖](https://forum.smart-teach.cn/d/2692-lun-tan-suo-you-fu-zhu-gong-ju-shou-ji-yu-cha-xun-tie)
+- [智教联盟辅助工具收集帖](https://forum.smart-teach.cn/d/3735-lun-tan-suo-you-fu-zhu-gong-ju-shou-ji-yu-cha-xun-tie)
 - [智教联盟站内辅助工具索引](https://blog.edicdn.eu.org/posts/smart-teach-tools.html)
 - [Awesome IWB - 交互式白板软件合集](https://aiwb.smart-teach.cn/)
 - [Awesome IWB - GitHub 项目版本](https://github.com/Awesome-Iwb/Awesome-Iwb)
