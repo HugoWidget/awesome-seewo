@@ -264,6 +264,22 @@
   **特点**：ffmpeg → AkVCam 零拷贝管道，无中间文件、无二次编码。  
   **许可证**：AGPL-3.0
 
+- [Project-Booth-1017](https://github.com/Project120511/Project-Booth-1017)
+
+  ![Stars](https://img.shields.io/github/stars/Project120511/Project-Booth-1017?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/Project120511/Project-Booth-1017?style=flat-square)  
+  **技术栈**：Batchfile、PowerShell、C#（.NET Framework）、Mono.Cecil  
+  **功能**：希沃视频展台本地化修改：移除摄像头品牌限制、自动更新、登录/微课/扫一扫/OCR/展台灯等。  
+  **特点**：解除设备校验以支持任意 UVC 摄像头。  
+  **许可证**：MIT（仅项目自有代码)
+
+- [EasiCameraLauncher](https://github.com/Obslist/EasiCameraLauncher)
+
+  ![Stars](https://img.shields.io/github/stars/Obslist/EasiCameraLauncher?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/Obslist/EasiCameraLauncher?style=flat-square)  
+  **技术栈**：C、Win32、TinyCC  
+  **功能**：希沃视频展台轻量启动器：双击显示置顶提示窗并检测展台。  
+  **特点**：单实例；不依赖 .NET/运行库，适合解决启动无视觉反馈导致反复点击的问题。  
+  **许可证**：GPL-3.0
+
 - [DeviceTrayMgr](https://github.com/howdy213/DeviceTrayMgr)
 
   ![Stars](https://img.shields.io/github/stars/howdy213/DeviceTrayMgr?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/howdy213/DeviceTrayMgr?style=flat-square)  
@@ -359,6 +375,30 @@
   **技术栈**：JavaScript、PowerShell、Batchfile  
   **功能**：轮询希沃云班班牌上的家长留言，交给本机 DeepSeek Harness 生成回答并回发云班；支持消息判重、回溯补发、暂停桥接与五段回路自检。  
   **特点**：全程本机运行，仅托盘图标；登录态只存本地；项目由 AI 生成，投入生产前需自行复核关键逻辑。  
+  **许可证**：MIT
+
+- [seewo-shape-config](https://github.com/wangjiacheng121/seewo-shape-config)
+
+  ![Stars](https://img.shields.io/github/stars/wangjiacheng121/seewo-shape-config?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/wangjiacheng121/seewo-shape-config?style=flat-square)  
+  **技术栈**：Python、Batchfile  
+  **功能**：让希沃白板 5 和/或希沃轻白板启动时默认进入「形状识别笔」模式。  
+  **特点**：只改配置，不替换 DLL、不注入进程。  
+  **许可证**：MIT
+
+- [seewo-camera-quick-button](https://github.com/wangjiacheng121/seewo-camera-quick-button)
+
+  ![Stars](https://img.shields.io/github/stars/wangjiacheng121/seewo-camera-quick-button?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/wangjiacheng121/seewo-camera-quick-button?style=flat-square)  
+  **技术栈**：Python、ctypes/Win32  
+  **功能**：为希沃轻白板书写界面增加原生风格的「视频展台」快捷按键。  
+  **特点**：独立悬浮窗方案，零第三方依赖，支持安装/卸载自启动。  
+  **许可证**：MIT
+
+- [seewo-quickshare](https://github.com/ZoeRift805/seewo-quickshare)
+
+  ![Stars](https://img.shields.io/github/stars/ZoeRift805/seewo-quickshare?style=flat-square) ![Last Commit](https://img.shields.io/github/last-commit/ZoeRift805/seewo-quickshare?style=flat-square)  
+  **技术栈**：C#、.NET 8、WPF  
+  **功能**：希沃快传：把课件、文档、图片拖进窗口，批量上传到云端并生成分享链接与二维码，无需登录。  
+  **特点**：支持文件/文件夹递归添加、上传进度等；单文件限制 500 MB，链接为公开直链。  
   **许可证**：MIT
 
 ## 账号与登录
